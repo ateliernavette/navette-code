@@ -1,0 +1,6 @@
+# Keep bug_report.md under that name: the app's Help › Report Issue opens /issues/new?template=bug_report.md.
+blank_issues_enabled: false
+contact_links:
+  - name: Questions and other support
+    url: https://navettecode.com/support
+    about: For anything that is not a bug or a feature request.

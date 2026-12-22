@@ -1,9 +1,20 @@
 # Navette
 
+[<img src=".github/assets/app-store-badge.svg" alt="Download Navette on the App Store" height="40">](https://apps.apple.com/app/id6845449783?ct=github)
+
+
 Navette is a code editor for iPad, built on [**Code - OSS**](https://github.com/microsoft/vscode), the foundation of Visual Studio Code. It brings the workbench, keymap and command palette you know from your desk to your iPad, on your own files, offline, with no account.
+
+
+<p align="center">
+  <img alt="Navette on an iPad, with a Python file open beside the Explorer" src=".github/assets/navette-editor.png">
+</p>
+
+## The Repository
 
 This repository is Navette's public issue tracker. It is where you report bugs and request features. The app's source code is not hosted here.
 
+- App Store: [Navette — Code Editor](https://apps.apple.com/app/id6845449783?ct=github)
 - Website: [navettecode.com](https://navettecode.com)
 - Release notes: [navettecode.com/updates](https://navettecode.com/updates)
 - Requires iPadOS 16.4 or later
